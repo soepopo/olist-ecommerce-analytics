@@ -1,0 +1,38 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Power BI files (may contain customer-level data)
+*.pbix
+*.pbit
+
+# Customer-level analysis exports
+customer_rfm.csv
+churn_summary.csv
+
+# Temporary and system files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
+
+# Credentials and environment variables
+.env
+*.env
+
+# Additional generated analysis exports
+rfm_segment_summary.csv
+cohort_retention.csv
+monthly_customer_metrics.csv
+
+# Local database backups
+*.sql.bak
+*.dump
